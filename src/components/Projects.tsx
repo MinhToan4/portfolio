@@ -122,6 +122,19 @@ export default function Projects() {
                           </a>
                         )}
 
+                        {item.githubUrl && (
+                          <a 
+                            href={item.githubUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="brutalist-border px-4 py-2.5 font-mono text-xs font-black uppercase tracking-wider bg-background hover:bg-primary hover:text-white transition-all duration-150 flex items-center gap-2 brutalist-shadow cursor-pointer"
+                          >
+                            <Terminal className="w-3.5 h-3.5" />
+                            <span>GITHUB REPO</span>
+                            <ArrowUpRight className="w-3.5 h-3.5 opacity-80" />
+                          </a>
+                        )}
+
                         {'mentorEmail' in item && item.mentorEmail && (
                           <a 
                             href={item.mentorEmail as string}
