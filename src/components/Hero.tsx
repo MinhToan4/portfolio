@@ -44,7 +44,7 @@ export default function Hero() {
 
       {/* Main Grid Content */}
       <div className="relative z-10 max-w-screen-2xl mx-auto w-full px-6 sm:px-8 md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-0 my-auto py-12">
-        
+
         {/* Left Column: Big Headline with slide-up cascade */}
         <div className="lg:col-span-8 flex flex-col justify-center lg:pr-12">
           <div className="space-y-6 lg:-mt-20">
@@ -98,14 +98,14 @@ export default function Hero() {
 
               <TiltContainer className="bg-background">
                 <div className="brutalist-border p-4 text-center brutalist-shadow h-full flex flex-col justify-center cursor-default hover:bg-primary/[0.02] hover:border-primary transition-colors group">
-                  <p className="font-heading text-2xl sm:text-3xl font-black text-primary group-hover:scale-105 transition-transform">7</p>
-                  <p className="font-mono text-[10px] sm:text-xs font-bold uppercase tracking-wider text-muted-foreground mt-1">BADGES</p>
+                  <p className="font-heading text-2xl sm:text-3xl font-black text-primary group-hover:scale-105 transition-transform">3.4k+</p>
+                  <p className="font-mono text-[10px] sm:text-xs font-bold uppercase tracking-wider text-muted-foreground mt-1">USERS</p>
                 </div>
               </TiltContainer>
 
               <TiltContainer className="bg-background">
                 <div className="brutalist-border p-4 text-center brutalist-shadow h-full flex flex-col justify-center cursor-default hover:bg-primary/[0.02] hover:border-primary transition-colors group">
-                  <p className="font-heading text-2xl sm:text-3xl font-black text-primary group-hover:scale-105 transition-transform">5+</p>
+                  <p className="font-heading text-2xl sm:text-3xl font-black text-primary group-hover:scale-105 transition-transform">7+</p>
                   <p className="font-mono text-[10px] sm:text-xs font-bold uppercase tracking-wider text-muted-foreground mt-1">SYSTEMS</p>
                 </div>
               </TiltContainer>
@@ -121,25 +121,25 @@ export default function Hero() {
           <div className="animate-marquee font-mono text-xs sm:text-sm font-black uppercase tracking-widest flex items-center gap-8 whitespace-nowrap">
             <span>[ SYSTEM: OPERATIONAL ]</span>
             <span className="text-primary">■</span>
-            <span>[ STACK: C++ / JAVA / PYTHON / TS / SQL ]</span>
+            <span>[ STACK: TS / PYTHON / NODE / JAVA / C# / THREE.JS / AWS ]</span>
             <span className="text-primary">■</span>
-            <span>[ TALENTED IT STUDENT - PTIT ]</span>
+            <span>[ AWS FCAJ BUILDER · SERVER LAB 3D · CLOUD QUEST ]</span>
             <span className="text-primary">■</span>
-            <span>[ STATUS: LOOKING FOR INTERNSHIP ]</span>
+            <span>[ HUAWEI ICT GLOBAL FIRST PRIZE ]</span>
             <span className="text-primary">■</span>
             <span>[ CUMULATIVE GPA: 3.81 / 4.00 ]</span>
             <span className="text-primary">■</span>
             <span>[ LOCATION: HANOI, VIETNAM ]</span>
             <span className="text-primary">■</span>
-            
+
             {/* Repeat for seamless loop */}
             <span>[ SYSTEM: OPERATIONAL ]</span>
             <span className="text-primary">■</span>
-            <span>[ STACK: C++ / JAVA / PYTHON / TS / SQL ]</span>
+            <span>[ STACK: TS / PYTHON / NODE / JAVA / C# / THREE.JS / AWS ]</span>
             <span className="text-primary">■</span>
-            <span>[ TALENTED IT STUDENT - PTIT ]</span>
+            <span>[ AWS FCAJ BUILDER · SERVER LAB 3D · CLOUD QUEST ]</span>
             <span className="text-primary">■</span>
-            <span>[ STATUS: LOOKING FOR INTERNSHIP ]</span>
+            <span>[ HUAWEI ICT GLOBAL FIRST PRIZE ]</span>
             <span className="text-primary">■</span>
             <span>[ CUMULATIVE GPA: 3.81 / 4.00 ]</span>
             <span className="text-primary">■</span>
